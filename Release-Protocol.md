@@ -1,6 +1,6 @@
 Using `v0.5.2` as an example:
 
-- Update [version](https://github.com/dduugg/yard-sorbet/blob/main/lib/yard-sorbet/version.rb) and [changelog](https://github.com/dduugg/yard-sorbet/blob/main/CHANGELOG.md) with new version info, and commit with message "Prepare v0.5.2"
+- Update [version](https://github.com/dduugg/yard-sorbet/blob/main/lib/yard-sorbet/version.rb) and [changelog](https://github.com/dduugg/yard-sorbet/blob/main/CHANGELOG.md) with new version info, `bundle` to update `Gemfile.lock`, and commit with message "Prepare v0.5.2"
 
 - Create tag v0.5.2 and build and push yard-sorbet-0.5.2.gem to rubygems.org:
 ```sh
